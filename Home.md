@@ -38,7 +38,7 @@ This is the kit built based on CYPM1321 which supports up to 2 ports USB PD port
 ### Board Overview
 
 The picture beneath shows the board outlook of PMGDuion kit and each of the board components are described followed.
-![](https://github.com/Infineon/PMG1-for-Arduino/tree/main/img/PMGDuino_Layout_Outlook.png)
+![](https://github.com/Infineon/PMG1-for-Arduino/blob/main/img/PMGDuino_Layout_Outlook.png)
 
 1. The Type-C PD connector of the port 0, which supports up to 28V (EPR) sinking mode (J6 power source input and outputting to J5) or sourcing mode (J7 power source input and outputting to J6); also this port supports USB full-speed data communication capability. <br/>
 2. The Type-C PD connector of the port 0, which supports up to 28V (EPR) sinking mode (J9 power source input and outputting to J8) or sourcing mode (J10 power source input and outputting to J9). <br/>
